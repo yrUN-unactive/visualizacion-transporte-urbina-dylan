@@ -1,0 +1,197 @@
+Archivo encontrado: operaciones-aeropuertos.csv
+
+PRIMERAS 5 FILAS:
+   mes_id aeropuerto_oaci internacional_domestico  cnt_operaciones
+0  200001            SCAP                       D                6
+1  200001            SCAR                       D              691
+2  200001            SCAR                       I              139
+3  200001            SCBA                       D              382
+4  200001            SCCC                       D               82
+
+CANTIDAD DE FILAS Y COLUMNAS:
+(16290, 4)
+
+NOMBRES DE COLUMNAS:
+['mes_id', 'aeropuerto_oaci', 'internacional_domestico', 'cnt_operaciones']
+
+TIPOS DE DATOS:
+mes_id                     int64
+aeropuerto_oaci              str
+internacional_domestico      str
+cnt_operaciones            int64
+dtype: object
+
+VALORES NULOS:
+mes_id                     0
+aeropuerto_oaci            0
+internacional_domestico    0
+cnt_operaciones            0
+dtype: int64
+
+FILAS DUPLICADAS:
+0
+
+===== ANÁLISIS DE CALIDAD =====
+
+1. RESUMEN ESTADÍSTICO:
+               mes_id aeropuerto_oaci internacional_domestico  cnt_operaciones
+count    16290.000000           16290                   16290     16290.000000
+unique            NaN              72                       2              NaN
+top               NaN            SCAR                       D              NaN
+freq              NaN             646                   12227              NaN
+mean    201371.180110             NaN                     NaN       661.232781
+std        774.250878             NaN                     NaN      1213.267939
+min     200001.000000             NaN                     NaN         1.000000
+25%     200708.000000             NaN                     NaN        24.000000
+50%     201406.000000             NaN                     NaN       172.000000
+75%     202010.000000             NaN                     NaN       783.750000
+max     202611.000000             NaN                     NaN     10722.000000
+
+2. AEROPUERTOS DIFERENTES:
+72
+
+3. TIPOS DE OPERACIONES:
+internacional_domestico
+D    12227
+I     4063
+Name: count, dtype: int64
+
+4. PRIMER MES REGISTRADO:
+200001
+
+5. ÚLTIMO MES REGISTRADO:
+202611
+
+6. TOTAL DE OPERACIONES:
+10771482
+
+7. OPERACIONES NEGATIVAS:
+0
+
+8. OPERACIONES IGUALES A CERO:
+0
+
+9. MESES CON FORMATO INVÁLIDO:
+0
+
+10. DUPLICADOS POR MES, AEROPUERTO Y TIPO:
+0
+
+===== PREPARACIÓN DE DATOS =====
+
+PRIMERAS 5 FILAS:
+   mes_id aeropuerto_oaci internacional_domestico  cnt_operaciones  anio  mes tipo_operacion
+0  200001            SCAP                       D                6  2000    1      Doméstico
+1  200001            SCAR                       D              691  2000    1      Doméstico
+2  200001            SCAR                       I              139  2000    1  Internacional
+3  200001            SCBA                       D              382  2000    1      Doméstico
+4  200001            SCCC                       D               82  2000    1      Doméstico
+
+COLUMNAS DISPONIBLES:
+['mes_id', 'aeropuerto_oaci', 'internacional_domestico', 'cnt_operaciones', 'anio', 'mes', 'tipo_operacion']
+
+TIPOS SIN CLASIFICAR:
+0
+
+===== ANÁLISIS DE OPERACIONES =====
+
+OPERACIONES POR AÑO:
+    anio  cnt_operaciones
+0   2000           330720
+1   2001           312769
+2   2002           342309
+3   2003           353627
+4   2004           339849
+5   2005           354470
+6   2006           327726
+7   2007           338638
+8   2008           319240
+9   2009           312520
+10  2010           344320
+11  2011           387733
+12  2012           417820
+13  2013           445752
+14  2014           423833
+15  2015           417541
+16  2016           424996
+17  2017           442009
+18  2018           476266
+19  2019           505786
+20  2020           279989
+21  2021           362151
+22  2022           468362
+23  2023           513864
+24  2024           531226
+25  2025           524301
+26  2026           473665
+
+TOP 10 AEROPUERTOS:
+  aeropuerto_oaci  cnt_operaciones
+0            SCEL          3161746
+1            SCTB          1290439
+2            SCIE           530519
+3            SCFA           494828
+4            SCDA           442932
+5            SCTE           426963
+6            SCSE           319191
+7            SCPF           313096
+8            SCRD           297368
+9            SCCF           276942
+
+OPERACIONES POR AÑO Y TIPO:
+    anio tipo_operacion  cnt_operaciones
+0   2000      Doméstico           291530
+1   2000  Internacional            39190
+2   2001      Doméstico           276473
+3   2001  Internacional            36296
+4   2002      Doméstico           303810
+5   2002  Internacional            38499
+6   2003      Doméstico           316059
+7   2003  Internacional            37568
+8   2004      Doméstico           302250
+9   2004  Internacional            37599
+10  2005      Doméstico           315846
+11  2005  Internacional            38624
+12  2006      Doméstico           287555
+13  2006  Internacional            40171
+14  2007      Doméstico           292166
+15  2007  Internacional            46472
+16  2008      Doméstico           273805
+17  2008  Internacional            45435
+18  2009      Doméstico           269512
+19  2009  Internacional            43008
+20  2010      Doméstico           298543
+21  2010  Internacional            45777
+22  2011      Doméstico           333627
+23  2011  Internacional            54106
+24  2012      Doméstico           359986
+25  2012  Internacional            57834
+26  2013      Doméstico           388481
+27  2013  Internacional            57271
+28  2014      Doméstico           364035
+29  2014  Internacional            59798
+30  2015      Doméstico           354922
+31  2015  Internacional            62619
+32  2016      Doméstico           359515
+33  2016  Internacional            65481
+34  2017      Doméstico           368470
+35  2017  Internacional            73539
+36  2018      Doméstico           399926
+37  2018  Internacional            76340
+38  2019      Doméstico           431929
+39  2019  Internacional            73857
+40  2020      Doméstico           249525
+41  2020  Internacional            30464
+42  2021      Doméstico           334475
+43  2021  Internacional            27676
+44  2022      Doméstico           414836
+45  2022  Internacional            53526
+46  2023      Doméstico           446579
+47  2023  Internacional            67285
+48  2024      Doméstico           452031
+49  2024  Internacional            79195
+50  2025      Doméstico           441714
+51  2025  Internacional            82587
+52  2026      Doméstico           400189
+53  2026  Internacional            73476
+
