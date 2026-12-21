@@ -106,3 +106,26 @@ la evolución temporal de las operaciones.
 Su interpretación debe considerar la cobertura
 temporal, la agregación utilizada y las
 limitaciones de los datos.
+
+## Verificación de cobertura temporal
+
+Se comprobó mediante Python la cantidad
+de meses disponibles para cada año.
+
+Resultados:
+
+- Período 2000-2025: 12 meses registrados por año.
+- Año 2026: 11 meses registrados.
+
+Se confirma que 2026 es el único año
+con menos de 12 meses registrados.
+
+Por esta razón, las visualizaciones de
+evolución anual consideran 2000-2025.
+
+Esta decisión permite comparar años
+con cobertura mensual equivalente.
+
+La comprobación de cobertura no garantiza
+que todos los aeropuertos tengan registros
+en cada mes.
